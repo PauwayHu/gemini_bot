@@ -10,14 +10,14 @@ def main():
         try:
             user_input = input("你：")
             if user_input.strip().lower() in {"exit", "quit"}:
-                print("阿橘：掰啦，記得早點睡！")
+                print("阿橘：掰")
                 break
 
             reply = bot.ask(user_input)
             print(f"阿橘：{reply}\n")
 
         except KeyboardInterrupt:
-            print("\n阿橘：強制關機喔？掰啦！")
+            print("\n阿橘：666")
             break
 
 
