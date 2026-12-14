@@ -1,0 +1,4 @@
+啟動虛擬環境
+.venv\Scripts\Activate.ps1
+在 VS Code 終端機（確認路徑在 D:\DH\gemini_bot 且前面有 (.venv)）安裝 QQ 機器人框架：
+pip install "nonebot2[fastapi]" nonebot-adapter-onebot
